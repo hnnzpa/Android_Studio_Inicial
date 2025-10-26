@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Activitat04.1</string>
+    <string name="header">IMC Calculator</string>
+    <string name="home">Home</string>
+    <string name="dona">Dona</string>
+    <string name="height">Altura</string>
+    <string name="weight">Peso</string>
+    <string name="age">Edad</string>
+    <string name="calculate">Calcular</string>
+    <string name="result">Tu resultado</string>
+    <string name="recalculate">Volver a calcular</string>
+    
+    
+    <string name="error">No se ha podido calcular tu IMC</string>
+
+    <string name="Type_bajo_peso">Bajo</string>
+    <string name="Desc_bajo_peso">Tu masa corporal es inferior a la saludable.</string>
+
+    <string name="Type_normal_peso">Normal</string>
+    <string name="Desc_normal_peso">Tu IMC representa un peso adecuado para tu altura.</string>
+
+    <string name="Type_alto_peso">Alto</string>
+    <string name="Desc_alto_peso">Tu IMC refleja un exceso moderado de grasa corporal.</string>
+
+    <string name="Type_obesidad_peso">Muy alto</string>
+    <string name="Desc_obesidad_peso">Tu IMC refleja un exceso de grasa corporal con posibles riesgos para la salud.</string>
+    
+    
+</resources>

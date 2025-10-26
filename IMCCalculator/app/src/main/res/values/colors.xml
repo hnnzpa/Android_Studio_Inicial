@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_grey">#2A2A2A</color>
+    <color name="card_background">#3F3E40</color>
+    <color name="cardFemale">#563D56</color>
+    <color name="selectedFemale">#562D56</color>
+    <color name="cardMale">#3D4C56</color>
+    <color name="selectedMale">#2C3056</color>
+    <color name="type">#E7A428</color>
+</resources>
