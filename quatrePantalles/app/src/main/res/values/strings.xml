@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">QuatrePantalles</string>
+    <string name="intr">Introdueix el teu nom d&#39;usuari: </string>
+    <string name="intrNum">Introdueix un numero (1:3)</string>
+    <string name="nom">Introdueix el teu nom</string>
+    <string name="iniciar">Iniciar</string>
+    <string name="numero">Tracta d&#39;endevinar un nombre del 1 al 3:</string>
+    <string name="endevina">Endevina</string>
+    <string name="aEndevinar">Nombre a endevinar:</string>
+    <string name="endevinat">Nombre triat per l\'usuari:</string>
+    <string name="torna">TORNA</string>
+    <string name="nomUser">Nom de l&#39;usuari\/a:</string>
+    <string name="encertat">Has encertat!</string>
+    <string name="fallat">Has fallat!</string>
+</resources>
